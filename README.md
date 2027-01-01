@@ -61,6 +61,7 @@ Commercial, cloud-hosted Security, Compliance Automation, and Identity Verificat
 | **[Onfido (Entrust)](https://www.onfido.com/)** | 🛂 End-to-End Document & Biometric KYC | **$400M – $650M Acquisition** (~$130M ARR) | **Custom Enterprise Quote** (Typ. ~$25,000/yr commit, ~$2.00–$6.00/check) | **No self-serve free tier** 🚫 (Custom enterprise demo & sales-provisioned sandbox trial only) |
 | **[Secureframe](https://secureframe.com/)** | 🤖 Compliance Automation & Comply AI | **$250M – $500M Est. Valuation** (~$20M+ ARR) | **$7,500/year** (Fundamentals tier) | **No self-serve free tier** 🚫 (30-minute personalized live demo; trial arranged via sales team) |
 | **[Jumio](https://www.jumio.com/)** | 🔐 KYX Platform, Biometrics & Screening | **$150M Growth Equity Round** (~$250M+ ARR) | **Custom Enterprise Quote** (Typ. ~$25,000–$50,000/yr commit, ~$2.50–$7.00/check) | **No self-serve free tier** 🚫 (Interactive web app demo tools + custom sales-provisioned PoC) |
+| **[secuveri](https://secuveri.com)** | 🇨🇭 Swiss Identity & Age Verification API | **Early stage** (Swiss GmbH, founded 2026) | **CHF 0.89/verification** (ID check; KYC + AML CHF 1.19, age check CHF 0.29) | **50 free verifications every month** 🆓, free sandbox, CHF 50 live credit on approval |
 
 ---
 
@@ -240,6 +241,12 @@ If you found this curated guide valuable, here are a few simple ways to support 
 - ☕ **Buy me a coffee / Sponsor**: If you'd like to support ongoing maintenance and new curated resources, check out my [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
 
 Every star, share, and contribution means the world! 🚀
+
+#### 🇨🇭 secuveri
+- **Focus:** Identity and age verification API from Switzerland
+- **Overview:** ID documents with NFC chip reading, selfie liveness and face match, morph and deepfake detection, sanctions/PEP screening and proof of address, plus swiyu (Swiss E-ID wallet) credentials in beta. EU hosting (Vienna).
+- **Starting Price:** CHF 0.89 per ID check (KYC + AML CHF 1.19, age check CHF 0.29), pay per use.
+- **Free Trial Details:** 50 free verifications every month, free sandbox, CHF 50 live credit on approval.
 
 ---
 
